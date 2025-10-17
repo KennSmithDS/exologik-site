@@ -1,0 +1,49 @@
+.section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  font-size: 32px;
+  color: #99eaff;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 12px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 5px;
+}
+
+.hero {
+  background: url('/exologik-hero.jpg') center/cover no-repeat;
+  text-align: center;
+  padding: 140px 20px 100px;
+  color: white;
+}
+
+.hero h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 60px;
+  text-shadow: 0 0 20px #00f2ff;
+}
+
+.hero p {
+  font-size: 1.2em;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #ccc;
+}
+
+a {
+  color: #00f2ff;
+  text-decoration: none;
+  margin: 0 10px;
+}
